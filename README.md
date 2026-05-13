@@ -20,7 +20,11 @@ My job is to configure all the routers in network and enable OSPF on them so tha
 
 I first checked the running-config on both routers and I saw that the connection is shutdown and no ip address has been configured on the interfaces. So I first added the IP address 192.168.12.1 and 192.168.168.12.2 on the serial connection interfaces resptfully. Then I turned on the interfaces with the "no shutdown" command.
 
-<img width="835" height="525" alt="Screenshot 2026-05-11 at 1 34 01 PM" src="https://github.com/user-attachments/assets/b29d15b2-d833-4ad7-9b01-1a1f9e809e6b" />
+<img width="396" height="93" alt="Screenshot 2026-05-13 at 1 03 32 PM" src="https://github.com/user-attachments/assets/cf49974b-b4b1-4382-9539-5046b854d09b" />
+
+<img width="761" height="146" alt="Screenshot 2026-05-13 at 1 02 27 PM" src="https://github.com/user-attachments/assets/3baafae7-3eea-4f41-a8fb-cdfae57997e0" />
+
+
 
 
 ### 2. Configure a loopback interface on each router.
