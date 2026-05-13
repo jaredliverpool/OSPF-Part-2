@@ -27,20 +27,20 @@ I first checked the running-config on both routers and I saw that the connection
 
 
 
-### 2. Configure a loopback interface on each router.
+### 2. Configure the serial connection between R1 and R2
 
-I configured a loopback interface on each router through the "interface l0" command. I added a loopback interface (which is a virtual interface) on each router as a backup interface for the physical interface. I configured the ip address 1.1.1.1/32 for R1. 2.2.2.2/32 for R2. Etc.
+I was asked to change the clock rate of the serial connection to 128000. In a serial connection, one end of the cable is the Data Communications Equipment (DCE) function and the other side functions as the Data Terminal Equipment (DTE). The DCE side needs to specify the clock rate (speed) of the connection. I checked the serial connection configuration on both routers using the "show controller" command. I saw that R1 has the DCE side. so I configured the speed of the interface using the "clock rate" command.
 
-<img width="835" height="525" alt="Screenshot 2026-05-11 at 1 34 01 PM" src="https://github.com/user-attachments/assets/7f2d9e0c-f4f3-4e6a-afa4-42dde3a7a10b" />
+<img width="905" height="646" alt="Screenshot 2026-05-13 at 1 15 31 PM (2)" src="https://github.com/user-attachments/assets/7935ea6b-a181-43eb-9e85-fd041b2e67d1" />
 
 
-### 3. Enable OSPF on each interface of the routers.
+
+### 3. Configure OSPF on R1 and R2
 
 I then enabled OSPF on each interface of each router by going into the interface and applying the "ip ospf 1 area 0" command in the CLI. I added a "passive-interface" command on the routers connected to end hosts so that no unnecessary OSPF traffic is being sent.
 
-<img width="793" height="187" alt="Screenshot 2026-05-11 at 2 21 09 PM" src="https://github.com/user-attachments/assets/8d7a8c68-0c5b-43be-b2a7-14f3e211c1a2" />
+<img width="840" height="154" alt="Screenshot 2026-05-13 at 1 19 45 PM (2)" src="https://github.com/user-attachments/assets/2f800f97-32ba-4987-821c-0099145e421d" />
 
-<img width="586" height="186" alt="Screenshot 2026-05-11 at 2 21 22 PM" src="https://github.com/user-attachments/assets/3ffef31f-40ff-4b42-bf65-c75e6301c31f" />
 
 
 
