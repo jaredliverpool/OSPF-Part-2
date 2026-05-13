@@ -6,7 +6,7 @@ In this project, I will configure the new serial connection between R1 and R2 as
 
 ##  Scenario
 
-My job is to configure all the routers in network and enable OSPF on them so that PC1 can send traffic through the devices in a timely manner as well as connect to the internet.
+My job is to configure all the routers in network and enable OSPF on them so that PC1 can send traffic through the devices in a timely manner as well as connect to the internet. I first checked the running-config on both routers and I saw that the connection is shutdown and no ip address has been configured on the interfaces. So I first added the IP address 192.168.12.1 and 192.168.168.12.2 on the serial connection interfaces resptfully. Then I turned on the interfaces with the "no shutdown" command.
 
 <img width="820" height="286" alt="Screenshot 2026-05-11 at 4 19 04 PM" src="https://github.com/user-attachments/assets/38642df8-6077-451f-944f-b26155898ef5" />
 
@@ -18,9 +18,7 @@ My job is to configure all the routers in network and enable OSPF on them so tha
 
 ### 1. Configure the connection between the newly added R1 and R2
 
-I first configured hostnames for each router using the "hostname" command in the CLI command. I called the first Router R1, I called the second Router R2, etc. Then I configured the ip address and the subnet mask on each interface, then  I enabled them using the "no shutdown" command.
-
-I repeated the process for the other three routers.
+The connection between R1 and R2 has not only been newly added but it is also a serial connection.
 
 <img width="835" height="525" alt="Screenshot 2026-05-11 at 1 34 01 PM" src="https://github.com/user-attachments/assets/b29d15b2-d833-4ad7-9b01-1a1f9e809e6b" />
 
